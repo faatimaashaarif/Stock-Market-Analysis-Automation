@@ -1,0 +1,62 @@
+[
+    {
+        "Date": "2025-10-01",
+        "Open": 100,
+        "High": 105,
+        "Low": 98,
+        "Close": 102,
+        "Volume": 1500000,
+        "DailyReturn": 0.0,
+        "MA_3": 0.0,
+        "MA_5": 0.0,
+        "Volatility": 0.07
+    },
+    {
+        "Date": "2025-10-02",
+        "Open": 102,
+        "High": 108,
+        "Low": 101,
+        "Close": 107,
+        "Volume": 1700000,
+        "DailyReturn": 0.049,
+        "MA_3": 0.0,
+        "MA_5": 0.0,
+        "Volatility": 0.0686
+    },
+    {
+        "Date": "2025-10-03",
+        "Open": 107,
+        "High": 110,
+        "Low": 105,
+        "Close": 109,
+        "Volume": 1600000,
+        "DailyReturn": 0.0187,
+        "MA_3": 106.0,
+        "MA_5": 0.0,
+        "Volatility": 0.0467
+    },
+    {
+        "Date": "2025-10-04",
+        "Open": 109,
+        "High": 112,
+        "Low": 108,
+        "Close": 110,
+        "Volume": 1800000,
+        "DailyReturn": 0.0092,
+        "MA_3": 108.67,
+        "MA_5": 0.0,
+        "Volatility": 0.0367
+    },
+    {
+        "Date": "2025-10-05",
+        "Open": 110,
+        "High": 115,
+        "Low": 109,
+        "Close": 114,
+        "Volume": 2000000,
+        "DailyReturn": 0.0364,
+        "MA_3": 111.0,
+        "MA_5": 108.4,
+        "Volatility": 0.0545
+    }
+]
